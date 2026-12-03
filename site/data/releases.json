@@ -1,5 +1,37 @@
 [
   {
+    "version": "0.17.1",
+    "date": "2026-12-03",
+    "summary": "",
+    "highlights": [
+      {
+        "kind": "Enhancements",
+        "title": "Worktrees are renamed inline",
+        "text": "Hovering a linked worktree row reveals an edit button next to its name; renaming moves the folder on disk and updates agent recents so sessions keep pointing at the work…"
+      },
+      {
+        "kind": "Enhancements",
+        "title": "New tabs and recent agent launchers in the agents view",
+        "text": "Hovering a tab reveals a `+` that inserts a new tab page directly to its right on the same repository, and the sidebar footer lists the three agent types used most recen…"
+      },
+      {
+        "kind": "Fixes",
+        "title": "Keyboard shortcuts reach gitmoire while a terminal has focus",
+        "text": "Agent tab switching (`Alt+1–9`, `Alt+←/→`, `Ctrl+Tab`), new agent and terminal tabs, pane split/close and the panel toggles are no longer swallowed by xterm."
+      },
+      {
+        "kind": "Fixes",
+        "title": "Checkout errors offer a way into the worktree holding the branch",
+        "text": "When a branch is already checked out in another worktree, the failure toast now carries an “Open worktree in gitmoire” action that opens that worktree in its own tab."
+      }
+    ],
+    "counts": {
+      "features": 0,
+      "enhancements": 2,
+      "fixes": 2
+    }
+  },
+  {
     "version": "0.17.0",
     "date": "2026-11-21",
     "summary": "",

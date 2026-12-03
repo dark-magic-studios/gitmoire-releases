@@ -369,7 +369,6 @@
     "id": "terminal.split",
     "label": "Split terminal",
     "group": "Panels",
-    "scope": "repo",
     "keys": [
       "ctrl+shift+d"
     ],
@@ -380,7 +379,6 @@
     "id": "terminal.closePane",
     "label": "Close active terminal pane",
     "group": "Panels",
-    "scope": "repo",
     "keys": [
       "ctrl+shift+w"
     ],
