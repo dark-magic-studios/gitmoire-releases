@@ -5,28 +5,18 @@
       "items": [
         {
           "done": false,
-          "text": "Worktrees: start an installed AI CLI inside a worktree from its row, a per-repo post-create setup command, merged badge with one-step cleanup",
-          "shipped": true
-        }
-      ]
-    },
-    {
-      "title": "Connected",
-      "items": [
+          "text": "AI rebase assist: a `suggestRebase` capability that proposes the interactive-rebase todo, validated, with a revertible preview",
+          "shipped": false
+        },
         {
           "done": false,
-          "text": "Azure DevOps and Bitbucket Server adapters (GitHub, GitLab and Bitbucket Cloud are in)",
+          "text": "Worktree per pull request: fetch any PR ref (fork PRs included) into a new worktree, with \"+ AI CLI\" from the PR list and detail view",
           "shipped": true
         },
         {
           "done": false,
-          "text": "Read-only pull request detail view (commits, CI status, review state)",
-          "shipped": true
-        },
-        {
-          "done": false,
-          "text": "Issue viewer",
-          "shipped": true
+          "text": "`gitmo difftool` / `gitmo mergetool`: let git hand external diffs and merges to gitmoire",
+          "shipped": false
         }
       ]
     },
@@ -39,16 +29,38 @@
         },
         {
           "done": false,
+          "text": "Custom actions imported from a repository file, behind a trust prompt"
+        },
+        {
+          "done": false,
           "text": "Multi-repo workspaces"
         },
         {
           "done": false,
           "text": "Performance: commit-graph file support for instant cold opens"
+        },
+        {
+          "done": false,
+          "text": "Push and fetch hook execution"
+        },
+        {
+          "done": false,
+          "text": "Stash and WIP nodes get their own graph lane treatment"
+        }
+      ]
+    },
+    {
+      "title": "Housekeeping",
+      "items": [
+        {
+          "done": false,
+          "text": "Rename `@darkmagicstudios/` packages to `@gitmoire/`, migrating config and keyring keys with backwards compatibility",
+          "shipped": false
         }
       ]
     }
   ],
-  "nonGoals": "enterprise admin tooling, built-in CI dashboards, in-app code review (commenting, approving and merging live on the forge's web UI, one click away), anything else that duplicates a forge's web UI without daily value.",
+  "nonGoals": "telemetry, accounts or a cloud service; enterprise admin tooling; built-in CI dashboards.",
   "potions": [
     {
       "feature": "Working Copy File-Tree View & Diff Navigation",

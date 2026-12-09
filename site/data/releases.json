@@ -1,5 +1,32 @@
 [
   {
+    "version": "0.18.0",
+    "date": "2026-12-09",
+    "summary": "",
+    "highlights": [
+      {
+        "kind": "Enhancements",
+        "title": "Agent review over any diff",
+        "text": "Review working changes, a branch range, or a pull request with an installed CLI agent (Claude Code, Codex, Gemini, OpenCode, Cursor, Antigravity)."
+      },
+      {
+        "kind": "Enhancements",
+        "title": "Post a review as one batch",
+        "text": "Drafts stay local until you press Post review."
+      },
+      {
+        "kind": "Enhancements",
+        "title": "Stats wrapped and history replay gain themes",
+        "text": "Pick an app theme for a share card or history replay, with lane colours and accents drawn from its palette, set your repository's logo as a badge or watermark, choose a…"
+      }
+    ],
+    "counts": {
+      "features": 0,
+      "enhancements": 3,
+      "fixes": 0
+    }
+  },
+  {
     "version": "0.17.1",
     "date": "2026-12-03",
     "summary": "",
